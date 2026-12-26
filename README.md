@@ -1,7 +1,7 @@
 ## Hi, I'm Amar 👋
 
-Engineering manager for integration and data platforms, with 15+ years of building and leading. I run a distributed
-team of about 20 engineers across the US and India, and I still like to get my hands on the architecture: event
+Engineering manager for integration and data platforms, with 15+ years of building and leading. I lead distributed
+engineering teams across multiple time zones, and I still like to get my hands on the architecture: event
 streaming, change data capture, microservices, and the analytics that sit on top of them.
 
 **What I care about as a manager:** teams that ship small changes often and safely, handoffs across time zones
