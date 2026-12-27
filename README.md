@@ -2,7 +2,7 @@
 
 Software Engineering Manager building data platforms, and open-source tools for the legacy estates most teams still run on.
 
-I lead data engineering teams across the US and India. My recent work: a CDC pipeline on Debezium and Kafka Streams covering 163 source connectors and about 150 topics, and a data catalog with an AI assistant that cut feature lead time by 30%.
+I lead distributed data engineering teams. My recent work: a CDC pipeline on Debezium and Kafka Streams covering 163 source connectors and about 150 topics, and a data catalog with an AI assistant that cut feature lead time by 30%.
 
 ## Legacy estate toolkit
 
@@ -24,6 +24,6 @@ Most migration projects fail at step one: nobody knows what they own. These tool
 
 ## Working with me
 
-For teams planning an SSRS migration, I offer a fixed-scope migration audit: inventory, security findings, and a sized plan. Details are on the [premium page](https://github.com/amarmanthena/ssrs-rdl-mapper/blob/main/premium/README.md) in the SSRS repo.
+For teams planning an SSRS migration, I offer a fixed-scope migration audit: inventory, security findings, and a sized plan.
 
 Feedback on any of these tools is welcome, especially from anyone who has run a real legacy estate through them.
