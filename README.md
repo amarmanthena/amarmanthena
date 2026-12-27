@@ -1,37 +1,29 @@
-## Hi, I'm Amar 👋
+# Amaresh Manthena
 
-Engineering manager for integration and data platforms, with 15+ years of building and leading. I lead distributed
-engineering teams across multiple time zones, and I still like to get my hands on the architecture: event
-streaming, change data capture, microservices, and the analytics that sit on top of them.
+Software Engineering Manager building data platforms, and open-source tools for the legacy estates most teams still run on.
 
-**What I care about as a manager:** teams that ship small changes often and safely, handoffs across time zones
-that don't cost a day, decisions written down, and engineers who grow into owners.
+I lead data engineering teams across the US and India. My recent work: a CDC pipeline on Debezium and Kafka Streams covering 163 source connectors and about 150 topics, and a data catalog with an AI assistant that cut feature lead time by 30%.
 
-### Featured projects
+## Legacy estate toolkit
 
-**Start here:** the [end-to-end order platform](https://github.com/amarmanthena/cdc-order-pipeline/tree/main/e2e) runs
-three of these repos as one system with a single `docker compose`. Orders placed through .NET services flow into a
-legacy SQL Server, out through change data capture, and into tested dbt marts. You can follow one order through every stop.
+Most migration projects fail at step one: nobody knows what they own. These tools map an estate first, then audit it, then size the move. Each one has a live demo you can click without installing anything.
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [cdc-order-pipeline](https://github.com/amarmanthena/cdc-order-pipeline) | Streaming SQL Server changes through Kafka, enriched in flight, with correct handling of updates and deletes | Debezium, Kafka, Kafka Streams, Spring Boot, Postgres |
-| [dbt-snowflake-order-analytics](https://github.com/amarmanthena/dbt-snowflake-order-analytics) | Turning CDC logs into tested analytics tables: SCD2 history, point-in-time joins, incremental models. [Browse the live dbt docs](https://amarmanthena.github.io/dbt-snowflake-order-analytics/) | dbt, Snowflake, DuckDB for CI |
-| [dotnet-outbox-orders](https://github.com/amarmanthena/dotnet-outbox-orders) | Services that never lose or duplicate an event, traced end to end | .NET 8, EF Core, Kafka, OpenTelemetry, Azure Bicep |
-| [em-playbook](https://github.com/amarmanthena/em-playbook) | How I run 1:1s, US and India handoffs, onboarding and incident reviews, plus a DORA metrics tool | Markdown, Python |
-| [ssrs-rdl-mapper](https://github.com/amarmanthena/ssrs-rdl-mapper) | A Claude skill that maps SSRS reports to their subreports, datasets, queries and parameter flow, as JSON, Markdown and a Mermaid diagram | Python, Claude Agent Skills, SSRS RDL |
+| Tool | What it does | Demo |
+| --- | --- | --- |
+| [ssrs-rdl-mapper](https://github.com/amarmanthena/ssrs-rdl-mapper) | Inventory, usage, security audit, and migration estimate for SSRS estates, with starter artefacts for Power BI, Tableau, Looker, and dbt. v1.0.0. | [Playground](https://amarmanthena.github.io/ssrs-rdl-mapper/playground/) |
+| [adf-pipeline-mapper](https://github.com/amarmanthena/adf-pipeline-mapper) | Pipeline graph, parameter flow, and lineage for Azure Data Factory and Synapse, plus run traces, cost estimate, and security audit. | [Demo](https://amarmanthena.github.io/adf-pipeline-mapper/) |
+| [pdi-pipeline-mapper](https://github.com/amarmanthena/pdi-pipeline-mapper) | Map and audit Pentaho PDI jobs and transformations, with a PDI to ADF converter and a sized migration backlog. | [Demo](https://amarmanthena.github.io/pdi-pipeline-mapper/) |
+| [dbt-snowflake-order-analytics](https://github.com/amarmanthena/dbt-snowflake-order-analytics) | dbt and Snowflake analytics project with generated docs. | [Docs](https://amarmanthena.github.io/dbt-snowflake-order-analytics/) |
 
-### Tech I work with
+## Background
 
-**Languages and frameworks:** C#/.NET, Java/Spring Boot, TypeScript/Angular, SQL, Python
-**Data and streaming:** Kafka, Kafka Streams, Debezium CDC, dbt, Snowflake, SQL Server, Postgres
-**Cloud and delivery:** Azure, AWS, Docker, GitHub Actions, GitLab CI, OpenTelemetry, Datadog
-**Also exploring:** agentic AI for engineering workflows, including Claude skills for legacy report migration
+- 15+ years in engineering, 5+ years leading teams
+- Kafka Streams, Debezium CDC, SQL Server, .NET, Angular, Python, PostgreSQL
+- Kubernetes, AWS, Azure, Spring Boot, Azure Data Factory
+- M.S. Computer Science, Florida International University. M.S. Analytics, Georgia Tech, expected December 2027
 
-### Learning
+## Working with me
 
-M.S. in Analytics at Georgia Tech (in progress). M.S. in Computer Science, Florida International University.
+For teams planning an SSRS migration, I offer a fixed-scope migration audit: inventory, security findings, and a sized plan. Details are on the [premium page](https://github.com/amarmanthena/ssrs-rdl-mapper/blob/main/premium/README.md) in the SSRS repo.
 
-### Get in touch
-
-I'm open to engineering manager roles in integration and data engineering.
+Feedback on any of these tools is welcome, especially from anyone who has run a real legacy estate through them.
